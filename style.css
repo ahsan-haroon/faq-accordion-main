@@ -1,0 +1,89 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background: linear-gradient(to bottom, #4a145e 35%, #f3e8f7 35%);
+}
+
+.card{
+  width:500px;
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.heading{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  margin-bottom:20px;
+}
+
+.heading .star{
+  font-size:28px;
+  color:#a729f5;
+}
+
+.heading h1{
+  font-size:32px;
+}
+
+.faq{
+  border-bottom:1px solid #eee;
+  padding:15px 0;
+}
+
+.question{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  cursor:pointer;
+}
+
+.question h3{
+  font-size:15px;
+}
+
+.icon{
+  background:#a729f5;
+  color:white;
+  width:25px;
+  height:25px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  border-radius:50%;
+  font-weight:bold;
+}
+
+.answer{
+  margin-top:10px;
+  font-size:14px;
+  color:#666;
+  display:none;
+  line-height:1.6;
+}
+
+.faq.active .answer{
+  display:block;
+}
+
+.faq.active .icon{
+  content:"−";
+}
+
+/* Responsive */
+@media(max-width:600px){
+  .card{
+    width:90%;
+  }
+}
